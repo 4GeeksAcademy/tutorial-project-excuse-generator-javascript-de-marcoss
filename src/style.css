@@ -1,21 +1,20 @@
 @import "bootstrap/dist/css/bootstrap.min.css";
-
 body {
     background: white;
 }
-
 .parrafo {
     display: flex;
-    text-align: center;
-    top: 50%;
-    left: 50%;
-    width: 100%;
     flex-direction: column;
     justify-content: center;
+    align-items: center;
     height: 100vh;
+    text-align: center;
 }
-
 #excuse {
     text-align: center;
-    ;
+    font-size: 35px;
+}
+#randomImage{
+    height: 300px;
+    width: 300px;
 }

@@ -21,4 +21,12 @@ window.onload = function () {
   document.getElementById("excuse").innerHTML = sentence;
 
   console.log("Hello Rigo from the console!");
+
+  let images = [
+    "https://ca-times.brightspotcdn.com/dims4/default/796e6c9/2147483647/strip/true/crop/1970x1108+39+0/resize/1200x675!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F12%2Fa5%2F79e097ccf62312d18a025f22ce48%2Fhoyla-recuento-11-cosas-aman-gatos-top-001",
+    "https://i.pinimg.com/originals/73/70/aa/7370aaba6a2f2b75429ab621c818843c.jpg",
+    "https://static.nationalgeographicla.com/files/styles/image_3200/public/comedy-wildlife-awards-squirel-stop.jpg?w=1600"
+  ];
+  let randomIndex = Math.floor(Math.random() * images.length);
+  document.getElementById("randomImage").src = images[randomIndex];
 };
